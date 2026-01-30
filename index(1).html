@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khalsa Panthak Media</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#0b0b0b;
+  color:#fff;
+  line-height:1.7;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(90deg,#ff9800,#ff5722);
+  padding:25px 15px;
+  text-align:center;
+  color:#000;
+}
+header h1{margin:0;font-size:clamp(26px,5vw,42px)}
+header p{margin-top:6px;font-weight:bold}
+
+/* BREAKING BAR */
+.breaking{
+  background:#111;
+  color:#ff9800;
+  padding:8px;
+  text-align:center;
+  font-weight:bold;
+  font-size:14px;
+}
+
+/* NAV */
+nav{
+  background:#000;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  padding:12px;
+}
+nav a{
+  color:#ff9800;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+}
+nav a:hover{color:#fff}
+
+/* HERO */
+.hero{
+  background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+  url("https://upload.wikimedia.org/wikipedia/commons/d/d4/Golden_Temple_night.jpg")
+  center/cover;
+  padding:90px 15px;
+  text-align:center;
+}
+.hero h2{font-size:clamp(24px,6vw,44px)}
+.hero p{max-width:900px;margin:auto}
+
+/* SECTIONS */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:70px 15px;
+}
+h2{
+  color:#ff9800;
+  text-align:center;
+  margin-bottom:25px;
+  font-size:clamp(22px,5vw,34px);
+}
+
+/* CARDS */
+.card{
+  background:#151515;
+  padding:22px;
+  border-radius:10px;
+  margin-bottom:20px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+/* VIDEO */
+.video iframe{
+  width:100%;
+  height:315px;
+  border:0;
+  border-radius:10px;
+}
+
+/* WIKI */
+iframe.wiki{
+  width:100%;
+  height:500px;
+  border:1px solid #333;
+  border-radius:10px;
+  background:#fff;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  padding:40px 15px;
+}
+.footer-team{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+.footer-team h3{color:#ff9800}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:18px;
+  margin-top:20px;
+}
+.footer-member img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  border:2px solid #ff9800;
+  object-fit:cover;
+}
+.footer-member{font-size:13px}
+.footer-copy{
+  margin-top:25px;
+  font-size:13px;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Khalsa Panthak Media</h1>
+  <p>ਸਿੱਖ ਇਤਿਹਾਸ • ਪੰਥ • ਸੱਚ • ਮੀਡੀਆ</p>
+</header>
+
+<div class="breaking">
+  🔴 BREAKING • Sikh History • Panthak News • Community Awareness
+</div>
+
+<nav>
+  <a href="#about">Sikhism</a>
+  <a href="#history">History</a>
+  <a href="#gurus">Gurus</a>
+  <a href="#leaders">Leaders</a>
+  <a href="#tv">Live TV</a>
+  <a href="#wiki">Wikipedia</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h2>Voice of Sikh History & Panth</h2>
+  <p>
+    A professional Sikh media channel preserving Sikh religion,
+    history, struggles, and Panthak truth worldwide.
+  </p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>Sikhism | ਸਿੱਖ ਧਰਮ</h2>
+<div class="card">
+Sikhism was founded by <strong>Guru Nanak Dev Ji</strong> in the 15th century.
+It teaches belief in One God (Ik Onkar), equality of all humans,
+honest living, sharing, and resistance against injustice.
+</div>
+</section>
+
+<!-- HISTORY -->
+<section id="history">
+<h2>Sikh History | ਸਿੱਖ ਇਤਿਹਾਸ</h2>
+<div class="card">1469 – Birth of Guru Nanak Dev Ji</div>
+<div class="card">1606 – Martyrdom of Guru Arjan Dev Ji</div>
+<div class="card">1699 – Creation of the Khalsa Panth</div>
+<div class="card">1799–1849 – Sikh Empire (Maharaja Ranjit Singh)</div>
+<div class="card">1984 – Attack on Sri Darbar Sahib</div>
+</section>
+
+<!-- GURUS -->
+<section id="gurus">
+<h2>The Ten Sikh Gurus</h2>
+<div class="card">
+From Guru Nanak Dev Ji to Guru Gobind Singh Ji,
+the Gurus shaped Sikh spirituality, courage, and sovereignty.
+Guru Granth Sahib Ji is the eternal Guru.
+</div>
+</section>
+
+<!-- LEADERS -->
+<section id="leaders">
+<h2>Great Sikh Leaders</h2>
+<div class="grid">
+  <div class="card"><strong>Baba Banda Singh Bahadur</strong><br>First Khalsa ruler</div>
+  <div class="card"><strong>Maharaja Ranjit Singh</strong><br>Founder of Sikh Empire</div>
+  <div class="card"><strong>Bhai Mani Singh</strong><br>Scholar & Martyr</div>
+  <div class="card"><strong>Sant Jarnail Singh Bhindranwale</strong><br>Modern Sikh leader</div>
+</div>
+</section>
+
+<!-- TV -->
+<section id="tv">
+<h2>Khalsa Panthak TV – Live & Videos</h2>
+<div class="grid video">
+  <iframe src="https://www.youtube.com/embed/live_stream?channel=UCdO4kZyevsRDdSJFbesSMqg"></iframe>
+  <iframe src="https://www.youtube.com/embed/A0QyeHnNhok"></iframe>
+</div>
+<div class="card" style="text-align:center">
+SUBSCRIBE TO OUR YOUTUBE CHANGEL
+</div>
+</section>
+
+<!-- WIKIPEDIA -->
+<section id="wiki">
+<h2>Wikipedia Knowledge Center</h2>
+
+<div class="card">
+<h3>Sikhism</h3>
+<iframe class="wiki" src="https://en.wikipedia.org/wiki/Sikhism"></iframe>
+</div>
+
+<div class="card">
+<h3>History of Sikhism</h3>
+<iframe class="wiki" src="https://en.wikipedia.org/wiki/History_of_Sikhism"></iframe>
+</div>
+
+<div class="card">
+<h3>Khalsa</h3>
+<iframe class="wiki" src="https://en.wikipedia.org/wiki/Khalsa"></iframe>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<div class="card" style="text-align:center">
+Email: contact@khalsapanthakmedia.com<br>
+YouTube • Facebook • Instagram
+</div>
+</section>
+
+<footer>
+  <div class="footer-team">
+    <h3>Our Media Team</h3>
+
+    <div class="footer-grid">
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/9MV8zcSR/Whats-App-Image-2026-01-19-at-3-17-53-PM.jpg"><br>
+        <strong>Prabjot Singh lady</strong><br>Editor
+      </div>
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/vH3cNXbd/IMG-3921-JPG.jpg"><br>
+        <strong>Gurvinder Singh </strong><br>Manger And CTO
+      </div>
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/hvX9twSC/Whats-App-Image-2026-01-19-at-3-37-07-PM.jpg"><br>
+        <strong>Surinder SIngh (CEO) </strong><br>CEO
+      </div>
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/QdwvNGjD/Whats-App-Image-2026-01-19-at-3-18-36-PM.jpg"><br>
+        <strong>Abhijot Singh Kashmir</strong><br>Journalist
+      </div>
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/VknWt3XD/Whats-App-Image-2026-01-19-at-3-36-48-PM.jpg"><br>
+        <strong>Arshveen Kaur</strong><br>Video
+      </div>
+      <div class="footer-member">
+        <img src="https://i.postimg.cc/RhhTnhTp/Whats-App-Image-2026-01-19-at-3-18-46-PM.jpg"><br>
+        <strong>Sukhpreet Kaur</strong><br>Social Media
+      </div>
+    </div>
+
+    <div class="footer-copy">
+      © 2026 Khalsa Panthak Media • Sikh History • Panth • Truth
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
